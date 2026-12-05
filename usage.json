@@ -11,10 +11,10 @@
   "claude_code": {
     "baseline_tokens": 15894738589,
     "baseline_until": "2026-04-24",
-    "since_tokens": 100878410524,
-    "since_records": 336127,
-    "total_tokens": 116773149113
+    "since_tokens": 101758547812,
+    "since_records": 339293,
+    "total_tokens": 117653286401
   },
-  "generated_at": "2026-12-04T12:01:02.852379Z",
-  "next_update_at": "2026-12-05T12:00:00Z"
+  "generated_at": "2026-12-05T12:01:11.540480Z",
+  "next_update_at": "2026-12-06T12:00:00Z"
 }
